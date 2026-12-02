@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cisco — Redes y Seguridad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Cabecera: 3 columnas (Menú, Logo, Herramientas) con navbar -->
+    <header class="bg-white border-bottom sticky-top">
+        <nav class="navbar navbar-expand-lg container py-2">
+            <div class="row w-100 align-items-center g-2">
+
+                <!-- Columna 1: Menú -->
+                <div class="col-4">
+                    <button class="navbar-toggler border-0 px-1" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false" aria-label="Mostrar menú">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="menuNav">
+                        <ul class="navbar-nav gap-lg-3 fw-medium small">
+                            <li class="nav-item"><a class="nav-link" href="#damero">Arquitectura</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#casos">Escenarios</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#pie">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Logo -->
+                <div class="col-4 text-center">
+                    <a class="navbar-brand logo-cisco fw-bold fs-4 m-0" href="#">
+                        <i class="bi bi-hdd-network me-1"></i>CISCO
+                    </a>
+                </div>
+
+                <!-- Columna 3: Herramientas -->
+                <div class="col-4 text-end">
+                    <a href="#buscar" class="btn btn-sm btn-light rounded-circle me-1" title="Buscar">
+                        <i class="bi bi-search"></i>
+                    </a>
+                    <a href="#usuario" class="btn btn-sm btn-light rounded-circle me-1" title="Cuenta">
+                        <i class="bi bi-person"></i>
+                    </a>
+                    <a href="#idioma" class="btn btn-sm btn-light rounded-circle d-none d-sm-inline-flex align-items-center justify-content-center" title="Idioma">
+                        <i class="bi bi-globe"></i>
+                    </a>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Jumbotron con card image-overlay -->
+        <section class="container-fluid px-0 mb-5">
+            <div class="card hero-card border-0 rounded-0 text-white">
+                <img src="https://picsum.photos/1600/600?random=41" loading="lazy" class="card-img hero-img rounded-0" alt="Infraestructura de red corporativa">
+                <div class="card-img-overlay hero-capa d-flex align-items-center">
+                    <div class="container">
+                        <div class="col-12 col-md-8 col-lg-6">
+                            <span class="badge text-bg-info mb-2">Infraestructura conectada</span>
+                            <h1 class="display-6 fw-bold mb-3">Redes estables y seguras para tu empresa</h1>
+                            <p class="mb-4 text-light">Conecta oficinas, centros de datos y puestos remotos con visibilidad de tráfico y control de accesos.</p>
+                            <a href="#damero" class="btn boton-cisco px-4 py-2">Ver soluciones</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Damero: filas de 2 columnas intercalando card e imagen esquemática (1 col en móvil) -->
+        <section id="damero" class="container my-5">
+
+            <!-- Fila 1: Card izq / Imagen der -->
+            <div class="row align-items-center g-4 mb-5 animar-scroll">
+                <div class="col-12 col-md-6">
+                    <div class="card tarjeta-damero p-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-light border mb-2">Switching y Wi-Fi</span>
+                            <h2 class="h4 fw-bold">Acceso de alta disponibilidad</h2>
+                            <p class="text-secondary mb-3">Switches y puntos de acceso pensados para mantener la conexión estable en sedes con mucho tráfico.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary">Detalles de red</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <img src="https://picsum.photos/800/500?random=42" loading="lazy" class="imagen-damero" alt="Esquema de conexión de red local y wifi">
+                </div>
+            </div>
+
+            <!-- Fila 2: Imagen izq / Card der -->
+            <div class="row align-items-center g-4 mb-5 animar-scroll">
+                <div class="col-12 col-md-6 order-2 order-md-1">
+                    <img src="https://picsum.photos/800/500?random=43" loading="lazy" class="imagen-damero" alt="Esquema de políticas de seguridad y firewall">
+                </div>
+                <div class="col-12 col-md-6 order-1 order-md-2">
+                    <div class="card tarjeta-damero p-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-light border mb-2">Ciberseguridad</span>
+                            <h2 class="h4 fw-bold">Segmentación y prevención</h2>
+                            <p class="text-secondary mb-3">Aísla zonas críticas de la red y controla qué usuarios o dispositivos pueden acceder a cada recurso.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary">Ver protección</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fila 3: Card izq / Imagen der -->
+            <div class="row align-items-center g-4 mb-5 animar-scroll">
+                <div class="col-12 col-md-6">
+                    <div class="card tarjeta-damero p-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-light border mb-2">Observabilidad</span>
+                            <h2 class="h4 fw-bold">Rendimiento extremo a extremo</h2>
+                            <p class="text-secondary mb-3">Detecta lentitud o caídas en rutas de red y aplicaciones en la nube antes de que afecten al servicio.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary">Explorar monitorización</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <img src="https://picsum.photos/800/500?random=44" loading="lazy" class="imagen-damero" alt="Esquema de monitorización de tráfico">
+                </div>
+            </div>
+
+            <!-- Fila 4: Imagen izq / Card der -->
+            <div class="row align-items-center g-4 mb-5 animar-scroll">
+                <div class="col-12 col-md-6 order-2 order-md-1">
+                    <img src="https://picsum.photos/800/500?random=45" loading="lazy" class="imagen-damero" alt="Esquema de colaboración y salas">
+                </div>
+                <div class="col-12 col-md-6 order-1 order-md-2">
+                    <div class="card tarjeta-damero p-4">
+                        <div class="card-body">
+                            <span class="badge text-bg-light border mb-2">Colaboración</span>
+                            <h2 class="h4 fw-bold">Comunicación sin cortes</h2>
+                            <p class="text-secondary mb-3">Videollamadas, mensajería y salas preparadas para trabajar igual de bien en oficina que en remoto.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary">Ver colaboración</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Fila de ancho completo resumida en una fila -->
+        <section class="franja-completa py-4 my-5 animar-scroll">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <div class="col-12 col-md-8">
+                        <h2 class="h5 fw-bold mb-1">Guías técnicas y laboratorios prácticos</h2>
+                        <p class="text-secondary small mb-0">Documentación de configuración, ejemplos de topologías y recursos de soporte.</p>
+                    </div>
+                    <div class="col-12 col-md-4 text-md-end">
+                        <a href="#" class="btn btn-dark btn-sm px-3 py-2">Abrir documentación</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Penúltima fila: 4 columnas en escritorio, 1 en móvil, con collapse al hacer clic -->
+        <section id="casos" class="container my-5 animar-scroll">
+            <h2 class="h4 fw-bold mb-4">Sectores y casos de uso <span class="fs-6 fw-normal text-secondary">(clic en la imagen)</span></h2>
+            <div class="row g-4">
+
+                <div class="col-12 col-lg-3">
+                    <img src="https://picsum.photos/500/320?random=46" loading="lazy" class="imagen-caso" alt="Entorno logístico" data-bs-toggle="collapse" data-bs-target="#colInfo1" aria-expanded="false">
+                    <div class="collapse mt-2" id="colInfo1">
+                        <div class="card card-body small bg-light border-0">
+                            <strong>Logística:</strong> Cobertura continua en naves y almacenes para terminales y escáneres.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-3">
+                    <img src="https://picsum.photos/500/320?random=47" loading="lazy" class="imagen-caso" alt="Entorno sanitario" data-bs-toggle="collapse" data-bs-target="#colInfo2" aria-expanded="false">
+                    <div class="collapse mt-2" id="colInfo2">
+                        <div class="card card-body small bg-light border-0">
+                            <strong>Sanidad:</strong> Red segmentada para proteger equipos clínicos y datos sensibles.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-3">
+                    <img src="https://picsum.photos/500/320?random=48" loading="lazy" class="imagen-caso" alt="Entorno comercial" data-bs-toggle="collapse" data-bs-target="#colInfo3" aria-expanded="false">
+                    <div class="collapse mt-2" id="colInfo3">
+                        <div class="card card-body small bg-light border-0">
+                            <strong>Comercio:</strong> Gestión centralizada de tiendas con conexión de respaldo automática.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-3">
+                    <img src="https://picsum.photos/500/320?random=49" loading="lazy" class="imagen-caso" alt="Entorno educativo" data-bs-toggle="collapse" data-bs-target="#colInfo4" aria-expanded="false">
+                    <div class="collapse mt-2" id="colInfo4">
+                        <div class="card card-body small bg-light border-0">
+                            <strong>Educación:</strong> Conectividad estable para aulas, campus y plataformas digitales.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Última fila: Iconos en escritorio / Accordion en pantalla pequeña -->
+    <footer id="pie" class="border-top py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+
+                    <!-- Escritorio -->
+                    <div class="d-none d-md-flex justify-content-between align-items-center">
+                        <span class="text-secondary small">Proyecto Maqueta Bootstrap</span>
+                        <div class="d-flex gap-3 fs-5">
+                            <a href="#" class="text-secondary" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-secondary" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                            <a href="#" class="text-secondary" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" class="text-secondary" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="text-secondary" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Móvil (accordion) -->
+                    <div class="accordion d-md-none" id="acordeonSocial">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed py-2 small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSocial" aria-expanded="false" aria-controls="collapseSocial">
+                                    Redes sociales
+                                </button>
+                            </h2>
+                            <div id="collapseSocial" class="accordion-collapse collapse" data-bs-parent="#acordeonSocial">
+                                <div class="accordion-body py-2 small">
+                                    <div class="d-flex flex-column gap-2">
+                                        <a href="#" class="text-decoration-none text-dark"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
+                                        <a href="#" class="text-decoration-none text-dark"><i class="bi bi-youtube me-2"></i>YouTube</a>
+                                        <a href="#" class="text-decoration-none text-dark"><i class="bi bi-twitter-x me-2"></i>X</a>
+                                        <a href="#" class="text-decoration-none text-dark"><i class="bi bi-instagram me-2"></i>Instagram</a>
+                                        <a href="#" class="text-decoration-none text-dark"><i class="bi bi-facebook me-2"></i>Facebook</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const elementos = document.querySelectorAll(".animar-scroll");
+        const observador = new IntersectionObserver((entradas) => {
+            entradas.forEach((entrada) => {
+                if (entrada.isIntersecting) {
+                    entrada.target.classList.add("visible");
+                    observador.unobserve(entrada.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        elementos.forEach((el) => observador.observe(el));
+    </script>
+</body>
+</html>
